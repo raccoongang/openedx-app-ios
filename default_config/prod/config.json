@@ -34,12 +34,13 @@
         "ENABLED": false,
         "KEY": ""
     },
-    "URI_SCHEME": "org.openedx.app",
+    "URI_SCHEME": "com.raccoongang.openedx.multitenant",
     "APP_STORE_ID": "0000000000",
-    "API_HOST_URL": "https://example-instance.example.com",
-    "SSO_URL": "https://example-instance.example.com/auth/login/tpa-saml/?auth_entry=login",
-    "SSO_FINISHED_URL": "https://example-instance.example.com/auth/login/tpa-saml/auth/complete/tpa-saml",
-    "OAUTH_CLIENT_ID": "example-oauth-client-id",
-    "INSTANCES_CATALOG_URL": "",
-    "INSTANCES": []
+    "API_HOST_URL": "https://multi-tenant.stepanok.com",
+    "SSO_URL": "",
+    "SSO_FINISHED_URL": "",
+    "OAUTH_CLIENT_ID": "multi-tenant-demo",
+    "INSTANCES_CATALOG_URL": "https://multi-tenant.stepanok.com/instances.json",
+    "INSTANCES": [],
+    "PLATFORM_NAME": "Multi-tenant"
 }
